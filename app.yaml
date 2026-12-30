@@ -1,0 +1,39 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: simple-cicd
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: simple-cicd
+  template:
+    metadata:
+      labels:
+        app: simple-cicd
+    spec:
+      containers:
+        - name: simple-cicd
+          image: thoufeek/simple-cicd:latest
+          ports:
+            - containerPort: 3000
+          imagePullPolicy: Always
+          resources:
+            requests:
+              cpu: 100m
+              memory: 128Mi
+            limits:
+              cpu: 500m
+              memory: 512Mi
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: simple-cicd-service
+spec:
+  type: LoadBalancer
+  selector:
+    app: simple-cicd
+  ports:
+    - port: 3000
+      targetPort: 3000
