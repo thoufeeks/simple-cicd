@@ -257,7 +257,7 @@ footer {
 <body>
 
 <header>
-    <div class="logo">🎄 Christmas Wonderland Trivandrum</div>
+    <div class="logo">🎄 Christmas Wonderland Kollam</div>
     <nav>
         <a href="#home">Home</a>
         <a href="#magic">Christmas Magic</a>
