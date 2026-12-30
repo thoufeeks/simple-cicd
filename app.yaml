@@ -15,9 +15,9 @@ spec:
       containers:
         - name: simple-cicd
           image: thoufeek/simple-cicd:latest
+          imagePullPolicy: Always
           ports:
             - containerPort: 3000
-          imagePullPolicy: Always
           resources:
             requests:
               cpu: 100m
