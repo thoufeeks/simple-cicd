@@ -269,7 +269,7 @@ footer {
 
     <div class="badge">✨ THE MOST WONDERFUL TIME OF THE YEAR ✨</div>
 
-    <h1>Merry <span>Christmas!</span></h1>
+    <h1>Happy <span>Newyear!</span></h1>
 
     <div class="tree">🎄</div>
 
